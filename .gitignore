@@ -1,0 +1,8 @@
+BankingSystem
+Bankingsystem
+*.o
+*.out
+build/
+.vscode/
+.DS_Store
+tempCodeRunnerFile
