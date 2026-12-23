@@ -5,6 +5,11 @@ using namespace std;//BankingSystem.cpp
 
 class Bank{
     static long long Account_num;
+    public:
+    string generateAccountNumber(){
+        return to_string(Account_num++);
+    }
+
 
 };
 long long Bank :: Account_num = 100000000001;
@@ -25,8 +30,6 @@ class BankAccount{
     //         Account_status = "Pending...";
     //     }
     // }
-
-    
 };
 
 class Customer{
@@ -63,18 +66,21 @@ class Customer{
         cout<< "Email_address:" << Email_address << endl;
         cout<< "D.O.B: " << DOB << endl;
         cout<< "PAN_No:" << PAN_No << endl;
-
     }
 };
-
 int main(){
     Customer c;
     cout << "========== CUSTOMER REGISTRATION ==========" << endl;
     cout << "Enter customer details" << endl;
-    c.setdetails();
-    cout << "============ CUSTOMER DETAILS =============" << endl;
-    c.displaydetails();
-    cout << "Customer registerd successfully!";
-    
+    // c.setdetails();
+    // cout << "============ CUSTOMER DETAILS =============" << endl;
+    // c.displaydetails();
+    // cout << "Customer registerd successfully!";
+    Bank b;
+    cout << b.generateAccountNumber() << endl;
+    cout << b.generateAccountNumber() << endl;
+    cout << b.generateAccountNumber() << endl;
+    cout << b.generateAccountNumber() << endl;
+    cout << b.generateAccountNumber() << endl;
 
 }
