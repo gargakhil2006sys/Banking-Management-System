@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 #include <random>
-using namespace std;//BankingSystem.cpp
+using namespace std;
 
 class Bank{
     static long long Account_num;
@@ -9,9 +9,8 @@ class Bank{
     string generateAccountNumber(){
         return to_string(Account_num++);
     }
-
-
 };
+
 long long Bank :: Account_num = 100000000001;
 
 class BankAccount{
@@ -22,6 +21,13 @@ class BankAccount{
     public:
     void setbalance(long long b){
         Balance = b;
+    }
+    void setAccountNumber(string s){
+        Account_Number = s;
+    }
+    string getAccountNumber(){
+        return Account_Number;
+
     }
     // void accstatus(){
     //     if(){
@@ -76,11 +82,12 @@ int main(){
     // cout << "============ CUSTOMER DETAILS =============" << endl;
     // c.displaydetails();
     // cout << "Customer registerd successfully!";
+    BankAccount a;
     Bank b;
-    cout << b.generateAccountNumber() << endl;
-    cout << b.generateAccountNumber() << endl;
-    cout << b.generateAccountNumber() << endl;
-    cout << b.generateAccountNumber() << endl;
-    cout << b.generateAccountNumber() << endl;
+    string s = b.generateAccountNumber();
+    a.setAccountNumber(s);
+    cout << a.getAccountNumber();
+
+    
 
 }
